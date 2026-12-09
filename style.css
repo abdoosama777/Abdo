@@ -1,585 +1,92 @@
-/* General Settings */
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    scroll-behavior: smooth;
 }
 
+html,
 body {
-    font-family: 'Poppins', sans-serif;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
     background: #ffffff;
-    color: #111111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     overflow-x: hidden;
 }
 
-
-/* Navigation Bar */
-
-header {
-    width: 90%;
-    max-width: 1200px;
-    margin: auto;
-    min-height: 100px;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-
-    padding: 15px 0;
-    border-bottom: 1px solid #eeeeee;
-}
-
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-.logo-icon {
-    width: 48px;
-    height: 48px;
-
-    background: #111111;
-    color: #ffbf00;
-
-    border-radius: 50%;
-
+.pass-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 16px;
     display: flex;
     justify-content: center;
     align-items: center;
-
-    font-size: 28px;
-    font-weight: 800;
-    font-style: italic;
-    flex-shrink: 0;
 }
 
-.logo-text h2 {
-    font-size: 21px;
-    font-weight: 800;
-    letter-spacing: -1px;
-    line-height: 1.1;
-}
-
-.logo-text span {
-    color: #777777;
-    font-size: 12px;
-    letter-spacing: 3px;
-}
-
-nav {
-    display: flex;
-    gap: 35px;
-}
-
-nav a {
-    text-decoration: none;
-    color: #555555;
-    font-size: 14px;
-    font-weight: 500;
-    transition: 0.3s;
-}
-
-nav a:hover {
-    color: #e9aa00;
-}
-
-.nav-btn {
-    background: #ffbf00;
-    padding: 12px 22px;
-    border-radius: 30px;
-
-    text-decoration: none;
-    color: #111111;
-
-    font-size: 13px;
-    font-weight: 700;
-    white-space: nowrap;
-
-    transition: 0.3s;
-}
-
-.nav-btn:hover {
-    background: #111111;
-    color: #ffffff;
-}
-
-
-/* Hero Section */
-
-.hero {
-    width: 90%;
-    max-width: 1200px;
-    margin: auto;
-
-    min-height: 650px;
-
-    display: grid;
-    grid-template-columns: 0.85fr 1.15fr;
-
-    align-items: center;
-    gap: 55px;
-
-    padding: 65px 0;
-}
-
-.tag {
-    display: inline-block;
-
-    background: #fff7df;
-    color: #a77a00;
-
-    padding: 9px 16px;
-    border-radius: 30px;
-
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 1px;
-}
-
-.hero-content h1 {
-    font-size: clamp(34px, 4.5vw, 58px);
-    line-height: 1.15;
-
-    margin: 22px 0;
-
-    font-weight: 800;
-    letter-spacing: -1.5px;
-}
-
-.hero-content h1 span {
-    color: #e5a900;
-}
-
-.hero-content p {
-    color: #777777;
-    font-size: 14px;
-    line-height: 1.9;
-
-    max-width: 430px;
-}
-
-.buttons {
-    display: flex;
-    gap: 15px;
-    margin-top: 30px;
-    flex-wrap: wrap;
-}
-
-.primary-btn,
-.secondary-btn {
-    padding: 14px 22px;
-    border-radius: 30px;
-
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: 700;
-
-    transition: 0.3s;
-}
-
-.primary-btn {
-    background: #ffbf00;
-    color: #111111;
-
-    box-shadow: 0 8px 20px rgba(255, 191, 0, 0.2);
-}
-
-.primary-btn:hover {
-    background: #111111;
-    color: #ffffff;
-    transform: translateY(-3px);
-}
-
-.secondary-btn {
-    border: 1px solid #dddddd;
-    color: #111111;
-}
-
-.secondary-btn:hover {
-    border-color: #ffbf00;
-    background: #fffaf0;
-}
-
-.slogan {
-    margin-top: 35px;
-
-    color: #999999;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 2px;
-}
-
-
-/* Boarding Pass */
-
-.ticket-container {
-    background: #ffffff;
-
-    padding: 25px;
-    border-radius: 25px;
-
-    border: 1px solid #eeeeee;
-
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.09);
-
-    transition: 0.4s;
-    width: 100%;
-}
-
-.ticket-container:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 25px 65px rgba(0, 0, 0, 0.13);
-}
-
-.ticket-heading {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-
-    margin-bottom: 18px;
-
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 1px;
-    color: #777777;
-}
-
-.status {
-    color: #399b60;
-    font-size: 10px;
-    white-space: nowrap;
-}
-
-
-/* Ticket Image - Display Only */
-
-.ticket {
-    width: 100%;
-    overflow: hidden;
-
-    border-radius: 13px;
-    border: 1px solid #eeeeee;
-
-    background: #ffffff;
-}
-
-.ticket img {
+.pass-wrapper img {
     display: block;
-
-    width: 100%;
-    height: auto;
-
-    object-fit: contain;
-}
-
-
-/* Ticket Footer */
-
-.ticket-footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-
-    padding: 18px 3px 4px;
-}
-
-.ticket-footer h3 {
-    font-size: 14px;
-}
-
-.ticket-footer p {
-    font-size: 11px;
-    color: #888888;
-}
-
-.ticket-label {
-    background: #fff3cb;
-    color: #9a7100;
-
-    padding: 8px 12px;
-    border-radius: 20px;
-
-    font-size: 10px;
-    font-weight: 800;
-    white-space: nowrap;
-}
-
-
-/* Fullscreen Boarding Pass Modal */
-
-.fullscreen-modal {
-    position: fixed;
-    inset: 0;
-    z-index: 9999;
-
-    background: rgba(10, 10, 10, 0.94);
-    backdrop-filter: blur(6px);
-
-    display: none;
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
-}
-
-.fullscreen-modal.active {
-    display: flex;
-}
-
-.fullscreen-content {
-    width: 100%;
-    max-width: 1100px;
-    max-height: 90vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.fullscreen-content img {
     max-width: 100%;
-    max-height: 88vh;
+    max-height: calc(100vh - 32px);
+    max-height: calc(100dvh - 32px);
     width: auto;
     height: auto;
     object-fit: contain;
-    border-radius: 14px;
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
-}
-
-.close-modal {
-    position: fixed;
-    top: 18px;
-    right: 20px;
-    z-index: 10000;
-
-    width: 44px;
-    height: 44px;
-    border: none;
-    border-radius: 50%;
-
-    background: #ffbf00;
-    color: #111111;
-    font-size: 28px;
-    line-height: 1;
-    font-weight: 700;
-    cursor: pointer;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
-    transition: 0.25s;
-}
-
-.close-modal:hover {
-    background: #ffffff;
-    transform: scale(1.06);
-}
-
-
-/* Features Section */
-
-.features {
-    background: #fffdf7;
-
-    border-top: 1px solid #f0eadb;
-    border-bottom: 1px solid #f0eadb;
-
-    padding: 45px 5%;
-
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
-}
-
-.feature {
-    text-align: center;
-    padding: 15px;
-}
-
-.feature-icon {
-    width: 55px;
-    height: 55px;
-
-    background: #ffedb5;
-    color: #9b7000;
-
     border-radius: 16px;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    margin: 0 auto 15px;
-
-    font-size: 24px;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.08);
+    opacity: 0;
+    transform: translateY(18px) scale(0.985);
+    animation: passEntrance 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.feature h3 {
-    font-size: 15px;
-    margin-bottom: 8px;
-}
-
-.feature p {
-    color: #888888;
-    font-size: 12px;
-    max-width: 280px;
-    margin: auto;
-}
-
-
-/* Footer */
-
-footer {
-    text-align: center;
-    padding: 35px 15px;
-}
-
-.footer-logo {
-    font-size: 18px;
-    font-weight: 800;
-    letter-spacing: 2px;
-}
-
-footer p {
-    color: #c09000;
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 3px;
-    margin: 8px 0;
-}
-
-footer span {
-    color: #999999;
-    font-size: 11px;
-}
-
-
-/* Responsive Design - Tablets & Medium Screens */
-
-@media (max-width: 950px) {
-
-    .hero {
-        grid-template-columns: 1fr;
-        gap: 40px;
-        min-height: auto;
-        padding: 45px 0;
-    }
-
-    .hero-content {
-        text-align: center;
-    }
-
-    .hero-content p {
-        margin: auto;
-    }
-
-    .buttons,
-    .slogan {
-        justify-content: center;
-    }
-
-    .ticket-container {
-        max-width: 700px;
-        margin: auto;
+@media (hover: hover) {
+    .pass-wrapper img:hover {
+        transform: translateY(-4px) scale(1.012);
+        box-shadow: 0 22px 48px rgba(0, 0, 0, 0.12);
     }
 }
 
+.pass-wrapper img:active {
+    transform: scale(0.99);
+}
 
-/* Responsive Design - Mobile Phones */
+@keyframes passEntrance {
+    0% {
+        opacity: 0;
+        transform: translateY(18px) scale(0.985);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
 
-@media (max-width: 650px) {
-
-    header {
-        min-height: auto;
-        padding: 16px 0;
+@media (prefers-reduced-motion: reduce) {
+    .pass-wrapper img {
+        opacity: 1;
+        transform: none;
+        animation: none;
+        transition: none;
     }
 
-    .logo-icon {
-        width: 40px;
-        height: 40px;
-        font-size: 22px;
+    .pass-wrapper img:hover,
+    .pass-wrapper img:active {
+        transform: none;
+    }
+}
+
+/* ضبط الشاشات الصغيرة (الموبايلات) */
+@media (max-width: 600px) {
+    .pass-wrapper {
+        padding: 10px;
     }
 
-    .logo-text h2 {
-        font-size: 18px;
-    }
-
-    .logo-text span {
-        font-size: 10px;
-        letter-spacing: 2px;
-    }
-
-    .nav-btn {
-        padding: 10px 16px;
-        font-size: 12px;
-    }
-
-    nav {
-        order: 3;
-        width: 100%;
-        justify-content: center;
-        gap: 24px;
-        padding-top: 12px;
-        border-top: 1px solid #f5f5f5;
-    }
-
-    nav a {
-        font-size: 13px;
-    }
-
-    .hero {
-        padding: 35px 0;
-        gap: 32px;
-    }
-
-    .hero-content h1 {
-        font-size: 32px;
-        letter-spacing: -1px;
-    }
-
-    .buttons {
-        flex-direction: column;
-        width: 100%;
-        max-width: 300px;
-        margin: 25px auto 0;
-    }
-
-    .primary-btn,
-    .secondary-btn {
-        width: 100%;
-        text-align: center;
-    }
-
-    .ticket-container {
-        padding: 16px;
-        border-radius: 20px;
-    }
-
-    .ticket-heading {
-        font-size: 9px;
-    }
-
-    .fullscreen-modal {
-        padding: 12px;
-    }
-
-    .close-modal {
-        top: 12px;
-        right: 12px;
-        width: 38px;
-        height: 38px;
-        font-size: 24px;
-    }
-
-    .features {
-        grid-template-columns: 1fr;
-        gap: 15px;
-        padding: 35px 5%;
+    .pass-wrapper img {
+        max-height: calc(100vh - 20px);
+        max-height: calc(100dvh - 20px);
+        border-radius: 12px;
     }
 }
