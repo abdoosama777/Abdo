@@ -4,193 +4,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>SALFORD Airlines</title>
-
+    <title>SALFORD Airlines - Boarding Pass</title>
     <link rel="stylesheet" href="style.css">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- Navigation Bar -->
-    <header>
-        <div class="logo">
-            <div class="logo-icon">S</div>
-            <div class="logo-text">
-                <h2>SALFORD</h2>
-                <span>AIRLINES</span>
-            </div>
-        </div>
-
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#boarding">Boarding Pass</a>
-            <a href="#about">About Us</a>
-        </nav>
-
-        <a href="#boarding" class="nav-btn">
-            My Ticket ↗
-        </a>
-    </header>
-
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-
-        <div class="hero-content">
-            <div class="tag">
-                ✦ YOUR JOURNEY STARTS HERE
-            </div>
-
-            <h1>
-                Fly Beyond<br>
-                <span>Your Expectations.</span>
-            </h1>
-
-            <p>
-                Welcome to SALFORD Airlines.
-                Discover the world with comfort, style,
-                and unforgettable travel experiences.
-            </p>
-
-            <div class="buttons">
-                <a href="#boarding" id="viewBoardingBtn" class="primary-btn">
-                    View Boarding Pass →
-                </a>
-
-                <a href="#about" class="secondary-btn">
-                    Discover More
-                </a>
-            </div>
-
-            <div class="slogan">
-                ✈ FLY • EXPLORE • DISCOVER
-            </div>
-        </div>
-
-        <!-- Online Boarding Pass -->
-        <div class="ticket-container" id="boarding">
-
-            <div class="ticket-heading">
-                <span>YOUR DIGITAL BOARDING PASS</span>
-                <span class="status">● READY TO FLY</span>
-            </div>
-
-            <div class="ticket">
-                <img
-                    id="boardingPassImg"
-                    src="Yellow Black and White Modern Boarding Pass Ticket.png"
-                    alt="SALFORD Airlines Online Boarding Pass"
-                >
-            </div>
-
-            <div class="ticket-footer">
-                <div>
-                    <h3>SALFORD Airlines</h3>
-                    <p>Your next destination awaits.</p>
-                </div>
-
-                <span class="ticket-label">
-                    DIGITAL PASS
-                </span>
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- Fullscreen Boarding Pass Modal -->
-    <div class="fullscreen-modal" id="boardingModal" aria-hidden="true">
-        <button class="close-modal" id="closeModalBtn" aria-label="Close Boarding Pass">&times;</button>
-        <div class="fullscreen-content">
-            <img id="modalBoardingImg" src="" alt="SALFORD Airlines Fullscreen Boarding Pass">
-        </div>
-    </div>
-
-    <!-- Features Section -->
-    <section class="features" id="about">
-
-        <div class="feature">
-            <div class="feature-icon">✈</div>
-            <h3>Comfortable Travel</h3>
-            <p>
-                Enjoy a comfortable journey to your destination.
-            </p>
-        </div>
-
-        <div class="feature">
-            <div class="feature-icon">✦</div>
-            <h3>Explore The World</h3>
-            <p>
-                Discover new places and unforgettable experiences.
-            </p>
-        </div>
-
-        <div class="feature">
-            <div class="feature-icon">◈</div>
-            <h3>Premium Experience</h3>
-            <p>
-                Travel with style and experience the difference.
-            </p>
-        </div>
-
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="footer-logo">
-            SALFORD AIRLINES
-        </div>
-
-        <p>FLY • EXPLORE • DISCOVER</p>
-
-        <span>
-            © 2027 SALFORD Airlines. All Rights Reserved.
-        </span>
-    </footer>
-
-    <script>
-        const viewBoardingBtn = document.getElementById('viewBoardingBtn');
-        const boardingPassImg = document.getElementById('boardingPassImg');
-        const boardingModal = document.getElementById('boardingModal');
-        const modalBoardingImg = document.getElementById('modalBoardingImg');
-        const closeModalBtn = document.getElementById('closeModalBtn');
-
-        function openBoardingFullscreen() {
-            modalBoardingImg.src = boardingPassImg.getAttribute('src');
-            modalBoardingImg.alt = boardingPassImg.alt;
-            boardingModal.classList.add('active');
-            boardingModal.setAttribute('aria-hidden', 'false');
-            document.body.style.overflow = 'hidden';
-        }
-
-        function closeBoardingFullscreen() {
-            boardingModal.classList.remove('active');
-            boardingModal.setAttribute('aria-hidden', 'true');
-            document.body.style.overflow = '';
-        }
-
-        viewBoardingBtn.addEventListener('click', function (e) {
-            e.preventDefault();
-            openBoardingFullscreen();
-        });
-
-        closeModalBtn.addEventListener('click', closeBoardingFullscreen);
-
-        boardingModal.addEventListener('click', function (e) {
-            if (e.target === boardingModal) {
-                closeBoardingFullscreen();
-            }
-        });
-
-        document.addEventListener('keydown', function (e) {
-            if (e.key === 'Escape' && boardingModal.classList.contains('active')) {
-                closeBoardingFullscreen();
-            }
-        });
-    </script>
+    <main class="pass-wrapper">
+        <!-- تأكد أن مسار الصورة هنا يطابق اسم ومكان صورتك داخل مجلد المشروع -->
+        <img
+            src="Yellow Black and White Modern Boarding Pass Ticket.png"
+            alt="SALFORD Airlines Boarding Pass"
+        >
+    </main>
 
 </body>
+
 </html>
